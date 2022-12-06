@@ -26,7 +26,7 @@
 
 <br />
 
-## :date: Project period
+## 📅  Project period
 
 - 기간 : 2022.11.8 ~ 2022.12.4
 
