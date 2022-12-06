@@ -1,1 +1,1 @@
-https://www.notion.so/codestates/ccbe6270dea64bf69cec2c788d9c9bb8
+[근로그 WireFrame](https://www.notion.so/codestates/ccbe6270dea64bf69cec2c788d9c9bb8)
