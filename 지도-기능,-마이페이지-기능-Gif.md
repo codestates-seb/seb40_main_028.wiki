@@ -1,7 +1,7 @@
 ### 지도 페이지
 - 주변 헬스장 검색 기능
 <p align = "left">
-<img src="https://user-images.githubusercontent.com/107402848/205823682-9f9a9b59-808b-4beb-a8a4-7a3216926865.gif" width="250" height="400"/>
+<img src="https://user-images.githubusercontent.com/105702862/205849501-5581f9e4-ff76-4989-8b61-96f012bbecb5.gif" width="250" height="400"/>
 </p>
 
 ### 마이 페이지
