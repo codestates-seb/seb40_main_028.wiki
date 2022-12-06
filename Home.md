@@ -9,6 +9,8 @@
 적극적인 커뮤니케이션을 위해 데일리 회의에서 각자 현재 상황 및 개발 내용을 공유하였습니다.
 
 ### 근로그 배포주소 : https://guenlog.vercel.app
+### QR코드 :<br />
+<img src="https://user-images.githubusercontent.com/105702862/205854851-38e037cc-8dd6-4b0a-96e6-7788f47eab03.png" />
 
 
 
@@ -21,8 +23,8 @@
 ## 👨‍👩‍👧‍👦 BE Members 
 |김영민 (BE 팀장)   |김찬중 (BE 팀원)                  |이충민 (BE 팀원)               |
 |----------------|-------------------------------|-----------------------------|
-|<img src='https://user-images.githubusercontent.com/104314701/195014647-071dcecb-ee2c-4664-8b13-1b0d3e9edd7a.png' width='150'>|<img src='https://user-images.githubusercontent.com/103996469/192595845-36d99b8c-ec46-41ff-98f7-aef452181093.png' width='150'/>|<img src='https://user-images.githubusercontent.com/104314701/194877479-b32226f2-50c9-4741-855a-a0ef5db9388d.png' width='150'/>|<img src='https://user-images.githubusercontent.com/104314701/194877509-fd0c2ee0-397a-4808-8c32-23a8144bfd94.png' width='150'/>|                  
-|[@ZeroMin-K](https://github.com/ZeroMin-K)        |[@ClimberCode](https://github.com/ClimberCode)           |[@chungmin23](https://github.com/chungmin23)           |[@Damm06](https://github.com/Damm06)       |
+|<img src='https://user-images.githubusercontent.com/107402848/205866263-5533d10b-b6bb-44dc-9ac2-070957ee1b1a.png' width='150'>|<img src='https://user-images.githubusercontent.com/107402848/205866028-12d06d92-d001-4533-96d7-2b7a646bbec3.png' width='150'/>|<img src='https://user-images.githubusercontent.com/107402848/205866588-a7abd455-5148-4264-bd45-b82626d72a7f.png' width='150'/>               
+|[@ZeroMin-K](https://github.com/ZeroMin-K)        |[@ClimberCode](https://github.com/ClimberCode)           |[@chungmin23](https://github.com/chungmin23) |
 
 <br />
 
